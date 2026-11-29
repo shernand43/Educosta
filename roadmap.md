@@ -1,0 +1,42 @@
+# Roadmap
+- [x] Incorporar Sobre Nosotros del archivo: diseño, imágenes, recuerdos y navegación en la misma pestaña
+- [x] Confirmar WhatsApp oficial de Sobre Nosotros
+- [x] Rediseñar sección Servicios (una tarjeta por pantalla) en la vista previa
+- [x] Entregar archivo HTML/CSS/JS de la sección para la página del usuario
+- [x] Rediseñar sección Contacto (formulario, tarjetas, mapa) + paquete HTML/CSS/JS
+- [x] Quitar Contacto; 7 servicios con pestañas de 3 en 3 en bucle
+- [x] Entregar paquete v3 (7 servicios en bucle) para guardar
+- [x] Sección Libros: 3 filas en carrusel (1 y 3 a la izquierda, 2 a la derecha), 10 libros con enlace
+- [x] Distintivo del logo en fila 2; filas sin libros repetidos, arrastre y pausa
+- [x] Franja de Servicios: fondo oscuro carbón con brillo dorado (preview + paquete v4)
+- [x] Libros: dejar dos filas, quitar el logo y usar fondo completamente blanco
+- [x] Libros: alinear dos marcos rojos al encabezado y contener el degradado dentro de ellos
+- [x] Libros: preparar dos destacados estrella y entregar paquete independiente
+- [x] Completar portadas de los libros estrella; sin enlaces por indicación del usuario en esta etapa
+- [x] Libros: quitar el borde rojo de las dos filas del carrusel (preview + paquete v2)
+- [x] Sección Revistas: carrusel de una revista por pantalla, fondo blanco con degradado
+- [ ] Enlaces de cada revista (bloqueado: el usuario los enviará)
+- [x] Noticias y publicaciones: sección compacta, separador dorado y carrusel circular de nueve tarjetas
+- [x] Noticias: incorporar la publicación compartida de Instagram
+- [x] Noticias: dejar nueve tarjetas con espacios de imagen vacíos y Lorem Ipsum por el momento
+- [x] Noticias: cambiar el fondo a carbón EDUCOSTA con brillo dorado
+- [x] Incorporar únicamente Contáctanos del archivo adjunto con separador dorado
+- [x] Contáctanos: correo educosta@cuc.edu.co, sin mapa y fondo rojo con colores legibles
+- [x] Footer: importar diseño con logo más grande, sin horarios, Instagram y mapa
+- [x] Footer: enlazar LinkedIn al perfil compartido de Editorial Educosta
+- [x] Nav-bar: importar diseño, conectar secciones y adaptar menú móvil
+- [x] Quitar Autores de Explorar mientras no exista esa sección
+
+- [x] Conectar imágenes de imagenes.zip y actualizar catálogo con 18 enlaces, 16 portadas y dos destacados sin enlaces
+- [x] Completar portadas de «Comunicación política, relaciones de poder y opinión pública en la Red» y «Las cláusulas abusivas en las normas de protección al consumidor» con las imágenes adjuntas
+- [x] Mantener los libros estrella sin enlaces por ahora
+- [x] Mantener «Memorias del patriarca» sin enlace por ahora
+- [x] Corregir selección de portadas en ambas filas del carrusel, incluidos los libros repetidos y los clics después de arrastrar
+- [x] Agregar el footer a /servicios y enlazar el PDF de política de datos desde el footer y la autorización del formulario
+- [x] Quitar por completo el indicador de enlace activo de la barra de navegación
+- [x] Actualizar el equipo de Sobre Nosotros: Leidy Perez Coronell, Kevin Villareal Jiménez, Jhon Moreno y Maria Claudia Escobar con sus cargos
+- [x] Resultados: 150 libros, 2 años de trayectoria y +300 autores; quitar el 96% y los reconocimientos, dejando solo «Nos indexan y respaldan»
+- [x] Botón «Solicitar servicio» en /servicios: lleva al apartado Contáctanos de la página principal (sin borrador de correo ni botón de llamada)
+- [x] Activar el botón de WhatsApp en /servicios con el número oficial
+- [x] Revisar compatibilidad previa a publicación, archivos, páginas, solicitudes y seguridad básica; registrar límites y pendientes en la revisión
+- [x] Entregar todas las imágenes en una carpeta descargable conservando la estructura del archivo original

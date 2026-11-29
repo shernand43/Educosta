@@ -1,0 +1,89 @@
+{
+  "scope": "Contact, footer, navigation and Sobre Nosotros from Nueva_carpeta archives, including educosta-conocenos-html.zip",
+  "capabilities": [
+    {
+      "capability": "Sobre Nosotros page, images and timeline memories",
+      "source": "educosta-conocenos-html.zip: index.html, css/styles.css, js/main.js and img",
+      "outcome": "Complete static page imported with scoped source design and ten uploaded assets. Desktop, 962x615 and mobile checked without overflow or page errors; same-tab navigation, all five memories, Escape, close and return links verified. All team images loaded after scrolling.",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "Sobre Nosotros contact actions",
+      "source": "CTA with sample WhatsApp number and alternate email",
+      "outcome": "Established EDUCOSTA email used; sample WhatsApp button disabled. Contact and catalogue return links verified.",
+      "status": "pending",
+      "next_action": "User supplies official WhatsApp number to activate its button; email delivery remains external"
+    },
+    {
+      "capability": "Navigation layout and responsive behavior",
+      "source": "nav-bar.html, nav-bar.css, nav-bar-animations.css and nav-bar.js",
+      "outcome": "Fixed navigation with red logo, brand tokens, desktop dropdowns, mobile accordion, Escape handling and section links; desktop, current viewport and mobile verified without overflow or page errors",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "Autores destination",
+      "source": "Original Explorar submenu; no Autores section exists",
+      "outcome": "Autores hidden provisionally while other destinations connect to existing sections",
+      "status": "pending",
+      "next_action": "User chooses whether to keep it hidden, disabled or linked to the book catalogue"
+    },
+    {
+      "capability": "Footer layout, logo and map",
+      "source": "footer.html, footer.css and logo_educosta_4.png",
+      "outcome": "Footer imported with enlarged logo and no hours; map, logo and mobile layout verified",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "Footer social links",
+      "source": "User request",
+      "outcome": "Instagram opens supplied profile, verified; LinkedIn displayed disabled pending destination; other networks removed",
+      "status": "pending",
+      "next_action": "User supplies LinkedIn profile URL"
+    },
+    {
+      "capability": "Contact content and layout",
+      "source": "contact-us.html and contact-us.css",
+      "outcome": "Inline section with existing gold divider; checked desktop and mobile without overflow",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "Form delivery",
+      "source": "Static form action=#; no delivery service",
+      "outcome": "Validated form initiates a mailto draft and reports that nothing has been sent; draft values tested",
+      "status": "verified",
+      "next_action": "User sends the draft in their email application; external email application and delivery not verified"
+    },
+    {
+      "capability": "Phone, email and map",
+      "source": "contact-us.html",
+      "outcome": "Phone preserved; email changed to educosta@cuc.edu.co and map removed at user request; verified",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "Database, records, auth, permissions, storage providers, payments, webhooks, callbacks, schedules, secrets and cutover",
+      "source": "Selected static contact HTML and CSS",
+      "outcome": "No such capabilities in selected section",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "Uploaded media and updated book catalogue",
+      "source": "imagenes.zip: organized assets and libros/links.txt",
+      "outcome": "All 45 supplied assets uploaded to this project. Every rendered image loaded on home, Sobre Nosotros and Servicios; desktop/mobile no horizontal overflow or page errors. All 18 catalogue links preserved and tested; representative link opens the correct repository URL, which presents an external challenge. Both featured covers displayed without links by user instruction.",
+      "status": "verified",
+      "next_action": "None for supplied media. External repository challenge prevents verifying publication contents."
+    },
+    {
+      "capability": "Two catalogue covers absent from image archive",
+      "source": "Two cover JPGs attached by user on 2026-11-28",
+      "outcome": "Both missing covers uploaded and matched to their existing catalogue entries. Browser verified both images load and retain their exact original repository links; zero pending cover slots and no runtime errors. All 18 catalogue titles now have covers.",
+      "status": "verified",
+      "next_action": "None"
+    }
+  ]
+}
